@@ -1,0 +1,8 @@
+{
+  "scope": "二进制游标按大端或小端读取 1 至 8 字节，越界不推进位置。",
+  "domain": "起点 0..8、宽度 0..9，在全 1 字节流上检查读取范围和位置。",
+  "mutant": [
+    "    if n < 1 || n > 8 || c.pos < 0 || c.pos > s.len - n { return 0, false; }",
+    "    if n < 1 || n >= 8 || c.pos < 0 || c.pos > s.len - n { return 0, false; }"
+  ]
+}
