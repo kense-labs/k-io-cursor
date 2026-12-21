@@ -8,7 +8,7 @@ English | [简体中文](README.zh-CN.md)
 
 ## Overview
 
-二进制游标按大端或小端读取 1 至 8 字节，越界不推进位置。
+二进制游标按大端或小端读取 1 至 8 字节，越界不推进位置。支持 `remaining`、`seek`、`skip`、`read_u8`、`read_bytes`、`peek_at` 与 `read_at`。
 
 ## Architecture
 

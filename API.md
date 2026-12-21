@@ -3,8 +3,13 @@
 建议导入名为 `io_cursor`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-read_at(input, options) -> Result
-cursor_diagnostic(error) -> Diagnostic
+remaining(c, len) -> i64
+seek(c, pos, len) -> bool
+skip(c, n, len) -> bool
+read_u8(c, s) -> (u8, bool)
+read_bytes(c, s, dst) -> bool
+peek_at(c, s, n, little) -> (u64, bool)
+read_at(c, s, n, little) -> (u64, bool)
 ```
 
 | 契约 | 含义 |
