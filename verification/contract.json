@@ -4,5 +4,12 @@
   "mutant": [
     "    if n < 1 || n > 8 || c.pos < 0 || c.pos > s.len - n { return 0, false; }",
     "    if n < 1 || n >= 8 || c.pos < 0 || c.pos > s.len - n { return 0, false; }"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 95,
+    "prefix": 94,
+    "previousFull": 90,
+    "previousSource": "c01337e1f2ea4f649f4fcb83bd2f24c49cfed234",
+    "preservedRowsSha256": "55145f79b687dbc8ab7bb7c7370d4433485de67fdfcc10925300a44bc922b9c9"
+  }
 }
